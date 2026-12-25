@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Inbound and outbound successful,Inbound and outbound successful,PASS,test-results.txt
+T02,Empty direction,Rejected: Invalid direction,Rejected: Invalid direction,PASS,test-results.txt
+T03,Insufficient stock,Rejected: Insufficient stock,Rejected: Insufficient stock,PASS,test-results.txt
+T04,Final stock balance,60 units,60 units,PASS,test-results.txt
